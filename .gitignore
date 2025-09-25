@@ -1,0 +1,4 @@
+/.env
+/.history
+/custom_templates.json
+/email_config.json
